@@ -1,16 +1,61 @@
-## Hi there 👋
+# Hi, I'm Paromita Das 👋
 
-<!--
-**romy0806/romy0806** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Analytics Leader with 16 years of experience transforming data into business strategy through Analytics, Machine Learning, and AI.
 
-Here are some ideas to get you started:
+## Areas of Expertise
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Customer Analytics
+- Product Analytics
+- Machine Learning
+- Recommendation Systems
+- AI & Generative AI
+- Customer Segmentation
+- Experimentation & A/B Testing
+- Predictive Modeling
+- Executive Data Storytelling
+
+## Featured Projects
+
+### Customer Growth Intelligence & Recommendation Engine
+Customer analytics platform using RFM segmentation, Pareto analysis, market basket analysis, and revenue opportunity modeling to identify growth opportunities and generate next-best-product recommendations.
+
+**Business Impact**
+- £916K estimated revenue growth opportunity
+- £113K cross-sell opportunity
+- RFM segmentation
+- Market Basket Analysis
+- Recommendation Engine
+
+👉 https://github.com/romy0806/customer-growth-recommendation-engine
+
+---
+
+### Personalization Engine for Content Optimization
+
+Machine learning solution using customer segmentation and logistic regression to improve click-through prediction.
+
+**Highlights**
+- +21% AUC improvement
+- K-Means clustering
+- Logistic Regression
+- Customer Segmentation
+
+👉 https://github.com/romy0806/personalization-engine-content-optimization
+
+---
+
+## Currently Learning
+
+- Agentic AI
+- LLM Applications
+- AI Assistants
+- MCP
+- RAG
+
+## Tech Stack
+
+Python • SQL • Pandas • NumPy • Scikit-learn • Tableau • Power BI • GitHub • OpenAI
+
+## Connect
+
+LinkedIn: https://www.linkedin.com/in/paromitadas
