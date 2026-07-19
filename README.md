@@ -16,6 +16,20 @@ Senior Analytics Leader with 16 years of experience transforming data into busin
 
 ## Featured Projects
 
+### Executive Analytics Intelligence
+
+AI-powered executive decision-support platform that consolidates Finance, Product, Marketing, Customer, Support, and Social Media data into a unified dashboard with AI-generated executive insights. Built to help leadership teams identify cross-functional trends, risks, opportunities, and recommended business actions from a single interface.
+
+**Highlights**
+- AI-generated executive briefings using LLMs
+- Interactive KPI dashboards with MoM, YoY & YTD analysis
+- Cross-functional business intelligence
+- Upload Excel & CSV business datasets
+- Trend analysis & executive reporting
+- Streamlit application with OpenAI integration
+
+👉 https://github.com/romy0806/executive-analytics-agent
+
 ### Customer Growth Intelligence & Recommendation Engine
 Customer analytics platform using RFM segmentation, Pareto analysis, market basket analysis, and revenue opportunity modeling to identify growth opportunities and generate next-best-product recommendations.
 
