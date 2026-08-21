@@ -16,6 +16,25 @@ Senior Analytics Leader with 16 years of experience transforming data into busin
 
 ## Featured Projects
 
+### Marketing Analytics Copilot
+
+Production-style marketing measurement workspace for campaign performance, marketing mix modeling, multi-touch attribution, experimentation, budget simulation, and client-ready reporting.
+
+**Highlights**
+
+- Marketing mix modeling with adstock, saturation, seasonality, and holdout validation
+- Seven attribution methods, including Markov and Shapley
+- Statistical experiment evaluation and deterministic budget scenarios
+- Dynamic filters with adaptive daily, weekly, and monthly reporting
+- Branded PDF and PowerPoint exports
+- 32 automated tests with GitHub Actions CI
+
+🚀 https://marketing-analytics-copilot.streamlit.app
+
+👉 https://github.com/romy0806/marketing-analytics-copilot
+
+---
+
 ### Executive Analytics Intelligence
 
 AI-powered executive decision-support platform that consolidates Finance, Product, Marketing, Customer, Support, and Social Media data into a unified dashboard with AI-generated executive insights. Built to help leadership teams identify cross-functional trends, risks, opportunities, and recommended business actions from a single interface.
